@@ -1,0 +1,229 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|e:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\controllers\\apicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|solutionrelative:controllers\\apicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|e:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\enums\\transporttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|solutionrelative:enums\\transporttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|e:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\enums\\servicestype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|solutionrelative:enums\\servicestype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|e:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\enums\\ticketstype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|solutionrelative:enums\\ticketstype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|e:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\implementation\\airplanecostcalculationstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|solutionrelative:implementation\\airplanecostcalculationstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|e:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\implementation\\buscostcalculationstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|solutionrelative:implementation\\buscostcalculationstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|e:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\implementation\\traincostcalculationstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|solutionrelative:implementation\\traincostcalculationstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|e:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\interfaces\\icostcalculationstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|solutionrelative:interfaces\\icostcalculationstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|e:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|solutionrelative:models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|e:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\models\\travelbookingcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|solutionrelative:models\\travelbookingcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|e:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|e:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\prak6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|solutionrelative:prak6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|e:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\prak6.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{19ADC920-6722-43FF-9D3A-8B3E7E21F2E7}|Prak6.csproj|solutionrelative:prak6.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "Models\\Booking.cs",
+              "ToolTip": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Models\\Booking.cs",
+              "RelativeToolTip": "Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:32:04.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICostCalculationStrategy.cs",
+              "DocumentMoniker": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Interfaces\\ICostCalculationStrategy.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ICostCalculationStrategy.cs",
+              "ToolTip": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Interfaces\\ICostCalculationStrategy.cs",
+              "RelativeToolTip": "Interfaces\\ICostCalculationStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:53:51.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TrainCostCalculationStrategy.cs",
+              "DocumentMoniker": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Implementation\\TrainCostCalculationStrategy.cs",
+              "RelativeDocumentMoniker": "Implementation\\TrainCostCalculationStrategy.cs",
+              "ToolTip": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Implementation\\TrainCostCalculationStrategy.cs",
+              "RelativeToolTip": "Implementation\\TrainCostCalculationStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:26:07.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BusCostCalculationStrategy.cs",
+              "DocumentMoniker": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Implementation\\BusCostCalculationStrategy.cs",
+              "RelativeDocumentMoniker": "Implementation\\BusCostCalculationStrategy.cs",
+              "ToolTip": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Implementation\\BusCostCalculationStrategy.cs",
+              "RelativeToolTip": "Implementation\\BusCostCalculationStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAACdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:26:26.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AirplaneCostCalculationStrategy.cs",
+              "DocumentMoniker": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Implementation\\AirplaneCostCalculationStrategy.cs",
+              "RelativeDocumentMoniker": "Implementation\\AirplaneCostCalculationStrategy.cs",
+              "ToolTip": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Implementation\\AirplaneCostCalculationStrategy.cs",
+              "RelativeToolTip": "Implementation\\AirplaneCostCalculationStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAACdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:25:26.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TransportType.cs",
+              "DocumentMoniker": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Enums\\TransportType.cs",
+              "RelativeDocumentMoniker": "Enums\\TransportType.cs",
+              "ToolTip": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Enums\\TransportType.cs",
+              "RelativeToolTip": "Enums\\TransportType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:49:59.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TicketsType.cs",
+              "DocumentMoniker": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Enums\\TicketsType.cs",
+              "RelativeDocumentMoniker": "Enums\\TicketsType.cs",
+              "ToolTip": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Enums\\TicketsType.cs",
+              "RelativeToolTip": "Enums\\TicketsType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:34:44.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServicesType.cs",
+              "DocumentMoniker": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Enums\\ServicesType.cs",
+              "RelativeDocumentMoniker": "Enums\\ServicesType.cs",
+              "ToolTip": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Enums\\ServicesType.cs",
+              "RelativeToolTip": "Enums\\ServicesType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:33:38.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApiController.cs",
+              "DocumentMoniker": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Controllers\\ApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ApiController.cs",
+              "ToolTip": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Controllers\\ApiController.cs*",
+              "RelativeToolTip": "Controllers\\ApiController.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvxsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:20:18.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TravelBookingContext.cs",
+              "DocumentMoniker": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Models\\TravelBookingContext.cs",
+              "RelativeDocumentMoniker": "Models\\TravelBookingContext.cs",
+              "ToolTip": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Models\\TravelBookingContext.cs",
+              "RelativeToolTip": "Models\\TravelBookingContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:30:54.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T15:51:54.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Prak6.csproj",
+              "DocumentMoniker": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Prak6.csproj",
+              "RelativeDocumentMoniker": "Prak6.csproj",
+              "ToolTip": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Prak6.csproj",
+              "RelativeToolTip": "Prak6.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-16T15:22:49.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Prak6.http",
+              "DocumentMoniker": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Prak6.http",
+              "RelativeDocumentMoniker": "Prak6.http",
+              "ToolTip": "E:\\\u0444\u0443\\\u0443\u0447\u0435\u0431\u0430 \u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0435\\\u0448\u0431\\06\\\u043F\u04400\\Prak6.http",
+              "RelativeToolTip": "Prak6.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-16T15:20:41.985Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

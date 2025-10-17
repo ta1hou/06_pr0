@@ -1,0 +1,38 @@
+[
+  {
+    "ContainingType": "Prak6.Controllers.ApiController",
+    "Method": "BuyTickets",
+    "RelativePath": "Api",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Prak6.Models.Booking",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Prak6.Controllers.ApiController",
+    "Method": "GetAllEnumListsAsync",
+    "RelativePath": "Api/available-transports",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

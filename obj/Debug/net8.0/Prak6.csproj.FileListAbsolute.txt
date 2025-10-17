@@ -1,0 +1,101 @@
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\Prak6.csproj.AssemblyReference.cache
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\Prak6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\Prak6.AssemblyInfoInputs.cache
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\Prak6.AssemblyInfo.cs
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\Prak6.csproj.CoreCompileInputs.cache
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\Prak6.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\Prak6.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\mrgre\source\repos\Prak6\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\mrgre\source\repos\Prak6\bin\Debug\net8.0\appsettings.json
+C:\Users\mrgre\source\repos\Prak6\bin\Debug\net8.0\Prak6.staticwebassets.endpoints.json
+C:\Users\mrgre\source\repos\Prak6\bin\Debug\net8.0\Prak6.exe
+C:\Users\mrgre\source\repos\Prak6\bin\Debug\net8.0\Prak6.deps.json
+C:\Users\mrgre\source\repos\Prak6\bin\Debug\net8.0\Prak6.runtimeconfig.json
+C:\Users\mrgre\source\repos\Prak6\bin\Debug\net8.0\Prak6.dll
+C:\Users\mrgre\source\repos\Prak6\bin\Debug\net8.0\Prak6.pdb
+C:\Users\mrgre\source\repos\Prak6\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\mrgre\source\repos\Prak6\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\mrgre\source\repos\Prak6\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\mrgre\source\repos\Prak6\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\scopedcss\bundle\Prak6.styles.css
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\Prak6.csproj.Up2Date
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\Prak6.dll
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\refint\Prak6.dll
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\Prak6.pdb
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\Prak6.genruntimeconfig.cache
+C:\Users\mrgre\source\repos\Prak6\obj\Debug\net8.0\ref\Prak6.dll
+C:\Users\taihou\Desktop\Prak6\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\taihou\Desktop\Prak6\bin\Debug\net8.0\appsettings.json
+C:\Users\taihou\Desktop\Prak6\bin\Debug\net8.0\Prak6.staticwebassets.endpoints.json
+C:\Users\taihou\Desktop\Prak6\bin\Debug\net8.0\Prak6.exe
+C:\Users\taihou\Desktop\Prak6\bin\Debug\net8.0\Prak6.deps.json
+C:\Users\taihou\Desktop\Prak6\bin\Debug\net8.0\Prak6.runtimeconfig.json
+C:\Users\taihou\Desktop\Prak6\bin\Debug\net8.0\Prak6.dll
+C:\Users\taihou\Desktop\Prak6\bin\Debug\net8.0\Prak6.pdb
+C:\Users\taihou\Desktop\Prak6\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\taihou\Desktop\Prak6\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\taihou\Desktop\Prak6\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\taihou\Desktop\Prak6\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\Prak6.csproj.AssemblyReference.cache
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\Prak6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\Prak6.AssemblyInfoInputs.cache
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\Prak6.AssemblyInfo.cs
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\Prak6.csproj.CoreCompileInputs.cache
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\Prak6.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\Prak6.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\scopedcss\bundle\Prak6.styles.css
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\Prak6.csproj.Up2Date
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\Prak6.dll
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\refint\Prak6.dll
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\Prak6.pdb
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\Prak6.genruntimeconfig.cache
+C:\Users\taihou\Desktop\Prak6\obj\Debug\net8.0\ref\Prak6.dll
+E:\фу\учеба актуальное\шб\06\пр0\bin\Debug\net8.0\appsettings.Development.json
+E:\фу\учеба актуальное\шб\06\пр0\bin\Debug\net8.0\appsettings.json
+E:\фу\учеба актуальное\шб\06\пр0\bin\Debug\net8.0\Prak6.staticwebassets.endpoints.json
+E:\фу\учеба актуальное\шб\06\пр0\bin\Debug\net8.0\Prak6.exe
+E:\фу\учеба актуальное\шб\06\пр0\bin\Debug\net8.0\Prak6.deps.json
+E:\фу\учеба актуальное\шб\06\пр0\bin\Debug\net8.0\Prak6.runtimeconfig.json
+E:\фу\учеба актуальное\шб\06\пр0\bin\Debug\net8.0\Prak6.dll
+E:\фу\учеба актуальное\шб\06\пр0\bin\Debug\net8.0\Prak6.pdb
+E:\фу\учеба актуальное\шб\06\пр0\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\фу\учеба актуальное\шб\06\пр0\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\фу\учеба актуальное\шб\06\пр0\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\фу\учеба актуальное\шб\06\пр0\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\Prak6.csproj.AssemblyReference.cache
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\Prak6.GeneratedMSBuildEditorConfig.editorconfig
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\Prak6.AssemblyInfoInputs.cache
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\Prak6.AssemblyInfo.cs
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\Prak6.csproj.CoreCompileInputs.cache
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\Prak6.MvcApplicationPartsAssemblyInfo.cs
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\Prak6.MvcApplicationPartsAssemblyInfo.cache
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\scopedcss\bundle\Prak6.styles.css
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\staticwebassets.build.json
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\staticwebassets.development.json
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\Prak6.csproj.Up2Date
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\Prak6.dll
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\refint\Prak6.dll
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\Prak6.pdb
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\Prak6.genruntimeconfig.cache
+E:\фу\учеба актуальное\шб\06\пр0\obj\Debug\net8.0\ref\Prak6.dll
